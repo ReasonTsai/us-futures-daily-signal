@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-01T11:07:28.866070+00:00",
+  "source": "Yahoo Finance unofficial chart endpoint",
+  "status": "ok",
+  "market_bias": "mixed",
+  "latest_market_date": "2026-12-01T05:00:00+00:00",
+  "markets": {
+    "ES": {
+      "data_time": "2026-12-01T05:00:00+00:00",
+      "bias": "neutral",
+      "scores": {
+        "bullish": 0,
+        "bearish": 0
+      },
+      "events": [],
+      "config": {
+        "moving_averages": [
+          5,
+          10,
+          20,
+          60,
+          120,
+          240
+        ],
+        "volume_lookback": 20,
+        "extreme_volume_multiple": 2.0,
+        "ma_touch_tolerance": 0.002,
+        "reclaim_lookback": 3,
+        "close_confirmation": 0.001
+      },
+      "warnings": [],
+      "source": "Yahoo Finance",
+      "symbol": "ES=F",
+      "bar_count": 503,
+      "data_quality": {
+        "dropped_invalid_bars": 0
+      },
+      "latest_close": 7385.75,
+      "latest_volume": 140471,
+      "previous_close": 7351.0,
+      "daily_change_pct": 0.4727
+    },
+    "NQ": {
+      "data_time": "2026-12-01T05:00:00+00:00",
+      "bias": "bullish",
+      "scores": {
+        "bullish": 1,
+        "bearish": 0
+      },
+      "events": [
+        {
+          "type": "ma_reclaim",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
+          "details": {
+            "period": 20,
+            "ma": 27253.075,
+            "close": 27286.75,
+            "reclaim_lookback": 3
+          }
+        }
+      ],
+      "config": {
+        "moving_averages": [
+          5,
+          10,
+          20,
+          60,
+          120,
+          240
+        ],
+        "volume_lookback": 20,
+        "extreme_volume_multiple": 2.0,
+        "ma_touch_tolerance": 0.002,
+        "reclaim_lookback": 3,
+        "close_confirmation": 0.001
+      },
+      "warnings": [],
+      "source": "Yahoo Finance",
+      "symbol": "NQ=F",
+      "bar_count": 503,
+      "data_quality": {
+        "dropped_invalid_bars": 0
+      },
+      "latest_close": 27286.75,
+      "latest_volume": 127768,
+      "previous_close": 27100.5,
+      "daily_change_pct": 0.6873
+    },
+    "YM": {
+      "data_time": "2026-12-01T05:00:00+00:00",
+      "bias": "neutral",
+      "scores": {
+        "bullish": 0,
+        "bearish": 0
+      },
+      "events": [],
+      "config": {
+        "moving_averages": [
+          5,
+          10,
+          20,
+          60,
+          120,
+          240
+        ],
+        "volume_lookback": 20,
+        "extreme_volume_multiple": 2.0,
+        "ma_touch_tolerance": 0.002,
+        "reclaim_lookback": 3,
+        "close_confirmation": 0.001
+      },
+      "warnings": [],
+      "source": "Yahoo Finance",
+      "symbol": "YM=F",
+      "bar_count": 503,
+      "data_quality": {
+        "dropped_invalid_bars": 0
+      },
+      "latest_close": 50958.0,
+      "latest_volume": 9980,
+      "previous_close": 50851.0,
+      "daily_change_pct": 0.2104
+    }
+  },
+  "errors": {},
+  "disclaimer": "研究用途，不構成投資建議。Yahoo Finance 為非正式資料介面。"
+}

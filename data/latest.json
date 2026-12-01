@@ -1,43 +1,18 @@
 {
-  "generated_at": "2026-11-28T04:09:27.251864+00:00",
+  "generated_at": "2026-12-01T11:07:28.866070+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
-  "market_bias": "bullish",
-  "latest_market_date": "2026-11-27T14:30:00+00:00",
+  "market_bias": "mixed",
+  "latest_market_date": "2026-12-01T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-11-27T14:30:00+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-01T05:00:00+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 2,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_hold",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
-          "details": {
-            "period": 5,
-            "ma": 7182.2,
-            "low": 7187.0,
-            "close": 7308.25
-          }
-        },
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 10,
-            "ma": 7282.975,
-            "close": 7308.25,
-            "reclaim_lookback": 3
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -56,20 +31,20 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 502,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7308.25,
-      "latest_volume": 1165682,
-      "previous_close": 7195.75,
-      "daily_change_pct": 1.5634
+      "latest_close": 7385.75,
+      "latest_volume": 140471,
+      "previous_close": 7351.0,
+      "daily_change_pct": 0.4727
     },
     "NQ": {
-      "data_time": "2026-11-27T14:30:00+00:00",
+      "data_time": "2026-12-01T05:00:00+00:00",
       "bias": "bullish",
       "scores": {
-        "bullish": 2,
+        "bullish": 1,
         "bearish": 0
       },
       "events": [
@@ -77,23 +52,11 @@
           "type": "ma_reclaim",
           "side": "bullish",
           "strength": "normal",
-          "reason": "MA5 曾被跌破，最新 K 棒重新站回",
+          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
           "details": {
-            "period": 5,
-            "ma": 26215.1,
-            "close": 26765.0,
-            "reclaim_lookback": 3
-          }
-        },
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 10,
-            "ma": 26725.7,
-            "close": 26765.0,
+            "period": 20,
+            "ma": 27253.075,
+            "close": 27286.75,
             "reclaim_lookback": 3
           }
         }
@@ -116,48 +79,23 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 502,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26765.0,
-      "latest_volume": 628125,
-      "previous_close": 26100.25,
-      "daily_change_pct": 2.5469
+      "latest_close": 27286.75,
+      "latest_volume": 127768,
+      "previous_close": 27100.5,
+      "daily_change_pct": 0.6873
     },
     "YM": {
-      "data_time": "2026-11-27T14:30:00+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-01T05:00:00+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 2,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 10,
-            "ma": 50335.9,
-            "close": 50821.0,
-            "reclaim_lookback": 3
-          }
-        },
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA240 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 240,
-            "ma": 50636.55,
-            "close": 50821.0,
-            "reclaim_lookback": 3
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -176,14 +114,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 502,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 50821.0,
-      "latest_volume": 63553,
-      "previous_close": 50228.0,
-      "daily_change_pct": 1.1806
+      "latest_close": 50958.0,
+      "latest_volume": 9980,
+      "previous_close": 50851.0,
+      "daily_change_pct": 0.2104
     }
   },
   "errors": {},
