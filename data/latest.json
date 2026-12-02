@@ -1,18 +1,31 @@
 {
-  "generated_at": "2026-12-01T11:07:28.866070+00:00",
+  "generated_at": "2026-12-02T17:46:04.361092+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
-  "market_bias": "mixed",
-  "latest_market_date": "2026-12-01T05:00:00+00:00",
+  "market_bias": "bullish",
+  "latest_market_date": "2026-12-02T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-01T05:00:00+00:00",
-      "bias": "neutral",
+      "data_time": "2026-12-02T05:00:00+00:00",
+      "bias": "bullish",
       "scores": {
-        "bullish": 0,
+        "bullish": 1,
         "bearish": 0
       },
-      "events": [],
+      "events": [
+        {
+          "type": "ma_hold",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "價格測試 MA20 後收在均線上方，且未有效跌破",
+          "details": {
+            "period": 20,
+            "ma": 7395.0125,
+            "low": 7380.5,
+            "close": 7424.5
+          }
+        }
+      ],
       "config": {
         "moving_averages": [
           5,
@@ -31,17 +44,17 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7385.75,
-      "latest_volume": 140471,
-      "previous_close": 7351.0,
-      "daily_change_pct": 0.4727
+      "latest_close": 7424.5,
+      "latest_volume": 806476,
+      "previous_close": 7415.25,
+      "daily_change_pct": 0.1247
     },
     "NQ": {
-      "data_time": "2026-12-01T05:00:00+00:00",
+      "data_time": "2026-12-02T05:00:00+00:00",
       "bias": "bullish",
       "scores": {
         "bullish": 1,
@@ -49,15 +62,15 @@
       },
       "events": [
         {
-          "type": "ma_reclaim",
+          "type": "ma_hold",
           "side": "bullish",
           "strength": "normal",
-          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
+          "reason": "價格測試 MA20 後收在均線上方，且未有效跌破",
           "details": {
             "period": 20,
-            "ma": 27253.075,
-            "close": 27286.75,
-            "reclaim_lookback": 3
+            "ma": 27225.525,
+            "low": 27233.75,
+            "close": 27478.25
           }
         }
       ],
@@ -79,23 +92,48 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 27286.75,
-      "latest_volume": 127768,
-      "previous_close": 27100.5,
-      "daily_change_pct": 0.6873
+      "latest_close": 27478.25,
+      "latest_volume": 460935,
+      "previous_close": 27563.25,
+      "daily_change_pct": -0.3084
     },
     "YM": {
-      "data_time": "2026-12-01T05:00:00+00:00",
-      "bias": "neutral",
+      "data_time": "2026-12-02T05:00:00+00:00",
+      "bias": "bullish",
       "scores": {
-        "bullish": 0,
+        "bullish": 2,
         "bearish": 0
       },
-      "events": [],
+      "events": [
+        {
+          "type": "ma_hold",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
+          "details": {
+            "period": 5,
+            "ma": 50850.4,
+            "low": 50924.0,
+            "close": 51372.0
+          }
+        },
+        {
+          "type": "ma_reclaim",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
+          "details": {
+            "period": 20,
+            "ma": 51142.3,
+            "close": 51372.0,
+            "reclaim_lookback": 3
+          }
+        }
+      ],
       "config": {
         "moving_averages": [
           5,
@@ -114,14 +152,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 50958.0,
-      "latest_volume": 9980,
-      "previous_close": 50851.0,
-      "daily_change_pct": 0.2104
+      "latest_close": 51372.0,
+      "latest_volume": 42507,
+      "previous_close": 50980.0,
+      "daily_change_pct": 0.7689
     }
   },
   "errors": {},
