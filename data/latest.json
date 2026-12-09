@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:50:42.836493+00:00",
+  "generated_at": "2026-12-09T07:01:23.277985+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "mixed",
-  "latest_market_date": "2026-12-08T05:00:00+00:00",
+  "latest_market_date": "2026-12-09T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-08T05:00:00+00:00",
+      "data_time": "2026-12-09T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -31,17 +31,17 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7257.25,
-      "latest_volume": 80525,
-      "previous_close": 7231.25,
-      "daily_change_pct": 0.3596
+      "latest_close": 7217.0,
+      "latest_volume": 80020,
+      "previous_close": 7261.5,
+      "daily_change_pct": -0.6128
     },
     "NQ": {
-      "data_time": "2026-12-08T05:00:00+00:00",
+      "data_time": "2026-12-09T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -66,17 +66,17 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26691.75,
-      "latest_volume": 73363,
-      "previous_close": 26490.75,
-      "daily_change_pct": 0.7588
+      "latest_close": 26427.25,
+      "latest_volume": 77444,
+      "previous_close": 26713.0,
+      "daily_change_pct": -1.0697
     },
     "YM": {
-      "data_time": "2026-12-08T05:00:00+00:00",
+      "data_time": "2026-12-09T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -101,14 +101,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 50544.0,
-      "latest_volume": 5887,
-      "previous_close": 50481.0,
-      "daily_change_pct": 0.1248
+      "latest_close": 50541.0,
+      "latest_volume": 5341,
+      "previous_close": 50779.0,
+      "daily_change_pct": -0.4687
     }
   },
   "errors": {},
