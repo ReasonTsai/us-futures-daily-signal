@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T10:42:20.852045+00:00",
+  "generated_at": "2026-12-11T11:44:11.572046+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "mixed",
-  "latest_market_date": "2026-12-10T05:00:00+00:00",
+  "latest_market_date": "2026-12-11T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-10T05:00:00+00:00",
+      "data_time": "2026-12-11T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -35,13 +35,13 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7219.25,
-      "latest_volume": 179278,
-      "previous_close": 7264.25,
-      "daily_change_pct": -0.6195
+      "latest_close": 7059.0,
+      "latest_volume": 229287,
+      "previous_close": 7053.0,
+      "daily_change_pct": 0.0851
     },
     "NQ": {
-      "data_time": "2026-12-10T05:00:00+00:00",
+      "data_time": "2026-12-11T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -70,13 +70,13 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26627.75,
-      "latest_volume": 130318,
-      "previous_close": 26884.25,
-      "daily_change_pct": -0.9541
+      "latest_close": 26070.5,
+      "latest_volume": 160404,
+      "previous_close": 26015.0,
+      "daily_change_pct": 0.2133
     },
     "YM": {
-      "data_time": "2026-12-10T05:00:00+00:00",
+      "data_time": "2026-12-11T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -105,10 +105,10 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 50386.0,
-      "latest_volume": 14212,
-      "previous_close": 50793.0,
-      "daily_change_pct": -0.8013
+      "latest_close": 49205.0,
+      "latest_volume": 19251,
+      "previous_close": 49184.0,
+      "daily_change_pct": 0.0427
     }
   },
   "errors": {},
