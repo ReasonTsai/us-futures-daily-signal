@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:44:11.572046+00:00",
+  "generated_at": "2026-12-12T11:56:40.194793+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "mixed",
@@ -31,14 +31,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7059.0,
-      "latest_volume": 229287,
+      "latest_close": 7068.75,
+      "latest_volume": 2140161,
       "previous_close": 7053.0,
-      "daily_change_pct": 0.0851
+      "daily_change_pct": 0.2233
     },
     "NQ": {
       "data_time": "2026-12-11T05:00:00+00:00",
@@ -66,14 +66,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26070.5,
-      "latest_volume": 160404,
+      "latest_close": 26322.5,
+      "latest_volume": 817846,
       "previous_close": 26015.0,
-      "daily_change_pct": 0.2133
+      "daily_change_pct": 1.182
     },
     "YM": {
       "data_time": "2026-12-11T05:00:00+00:00",
@@ -101,14 +101,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 49205.0,
-      "latest_volume": 19251,
+      "latest_close": 49032.0,
+      "latest_volume": 107778,
       "previous_close": 49184.0,
-      "daily_change_pct": 0.0427
+      "daily_change_pct": -0.309
     }
   },
   "errors": {},
