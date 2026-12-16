@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T16:10:43.358638+00:00",
+  "generated_at": "2026-12-16T09:56:35.595124+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "mixed",
-  "latest_market_date": "2026-12-15T05:00:00+00:00",
+  "latest_market_date": "2026-12-16T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-15T05:00:00+00:00",
+      "data_time": "2026-12-16T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -31,23 +31,36 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7015.5,
-      "latest_volume": 1037514,
-      "previous_close": 6991.75,
-      "daily_change_pct": 0.3397
+      "latest_close": 7010.75,
+      "latest_volume": 221126,
+      "previous_close": 6899.0,
+      "daily_change_pct": 1.6198
     },
     "NQ": {
-      "data_time": "2026-12-15T05:00:00+00:00",
-      "bias": "neutral",
+      "data_time": "2026-12-16T05:00:00+00:00",
+      "bias": "bullish",
       "scores": {
-        "bullish": 0,
+        "bullish": 1,
         "bearish": 0
       },
-      "events": [],
+      "events": [
+        {
+          "type": "ma_reclaim",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "MA5 曾被跌破，最新 K 棒重新站回",
+          "details": {
+            "period": 5,
+            "ma": 26074.65,
+            "close": 26300.0,
+            "reclaim_lookback": 3
+          }
+        }
+      ],
       "config": {
         "moving_averages": [
           5,
@@ -66,17 +79,17 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26247.5,
-      "latest_volume": 374912,
-      "previous_close": 25987.25,
-      "daily_change_pct": 1.0015
+      "latest_close": 26300.0,
+      "latest_volume": 116916,
+      "previous_close": 25748.5,
+      "daily_change_pct": 2.1419
     },
     "YM": {
-      "data_time": "2026-12-15T05:00:00+00:00",
+      "data_time": "2026-12-16T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -101,14 +114,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 503,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 48456.0,
-      "latest_volume": 59624,
-      "previous_close": 48558.0,
-      "daily_change_pct": -0.2101
+      "latest_close": 48309.0,
+      "latest_volume": 17139,
+      "previous_close": 47757.0,
+      "daily_change_pct": 1.1559
     }
   },
   "errors": {},
