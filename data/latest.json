@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T02:43:15.650500+00:00",
+  "generated_at": "2026-12-18T01:39:59.731397+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "bullish",
-  "latest_market_date": "2026-12-17T02:33:13+00:00",
+  "latest_market_date": "2026-12-18T01:29:56+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-17T02:33:13+00:00",
+      "data_time": "2026-12-18T01:29:56+00:00",
       "bias": "bullish",
       "scores": {
-        "bullish": 1,
+        "bullish": 3,
         "bearish": 0
       },
       "events": [
@@ -20,8 +20,32 @@
           "reason": "MA5 曾被跌破，最新 K 棒重新站回",
           "details": {
             "period": 5,
-            "ma": 7000.05,
-            "close": 7068.5,
+            "ma": 7031.0,
+            "close": 7223.25,
+            "reclaim_lookback": 3
+          }
+        },
+        {
+          "type": "ma_reclaim",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
+          "details": {
+            "period": 10,
+            "ma": 7127.0,
+            "close": 7223.25,
+            "reclaim_lookback": 3
+          }
+        },
+        {
+          "type": "ma_reclaim",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
+          "details": {
+            "period": 20,
+            "ma": 7198.7375,
+            "close": 7223.25,
             "reclaim_lookback": 3
           }
         }
@@ -44,17 +68,17 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 505,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7068.5,
-      "latest_volume": 59432,
+      "latest_close": 7223.25,
+      "latest_volume": 36404,
       "previous_close": 6972.25,
-      "daily_change_pct": 1.3805
+      "daily_change_pct": 3.6
     },
     "NQ": {
-      "data_time": "2026-12-17T02:33:12+00:00",
+      "data_time": "2026-12-18T01:29:55+00:00",
       "bias": "bullish",
       "scores": {
         "bullish": 2,
@@ -68,8 +92,8 @@
           "reason": "MA10 曾被跌破，最新 K 棒重新站回",
           "details": {
             "period": 10,
-            "ma": 26409.425,
-            "close": 26746.25,
+            "ma": 26476.5,
+            "close": 27417.0,
             "reclaim_lookback": 3
           }
         },
@@ -80,8 +104,8 @@
           "reason": "MA20 曾被跌破，最新 K 棒重新站回",
           "details": {
             "period": 20,
-            "ma": 26575.2625,
-            "close": 26746.25,
+            "ma": 26608.8,
+            "close": 27417.0,
             "reclaim_lookback": 3
           }
         }
@@ -104,35 +128,23 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 505,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 26746.25,
-      "latest_volume": 46807,
+      "latest_close": 27417.0,
+      "latest_volume": 32662,
       "previous_close": 26249.0,
-      "daily_change_pct": 1.8944
+      "daily_change_pct": 4.4497
     },
     "YM": {
-      "data_time": "2026-12-17T02:33:11+00:00",
+      "data_time": "2026-12-18T01:29:50+00:00",
       "bias": "bullish",
       "scores": {
-        "bullish": 2,
+        "bullish": 1,
         "bearish": 0
       },
       "events": [
-        {
-          "type": "ma_hold",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
-          "details": {
-            "period": 5,
-            "ma": 48345.4,
-            "low": 48283.0,
-            "close": 48444.0
-          }
-        },
         {
           "type": "ma_reclaim",
           "side": "bullish",
@@ -140,8 +152,8 @@
           "reason": "MA5 曾被跌破，最新 K 棒重新站回",
           "details": {
             "period": 5,
-            "ma": 48345.4,
-            "close": 48444.0,
+            "ma": 48506.8,
+            "close": 49251.0,
             "reclaim_lookback": 3
           }
         }
@@ -164,14 +176,14 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 505,
+      "bar_count": 504,
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 48444.0,
-      "latest_volume": 4541,
+      "latest_close": 49251.0,
+      "latest_volume": 4002,
       "previous_close": 47936.0,
-      "daily_change_pct": 1.0597
+      "daily_change_pct": 2.7432
     }
   },
   "errors": {},
