@@ -1,43 +1,18 @@
 {
-  "generated_at": "2026-12-19T01:33:51.639513+00:00",
+  "generated_at": "2026-12-22T03:27:44.353591+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
-  "market_bias": "bullish",
-  "latest_market_date": "2026-12-17T05:00:00+00:00",
+  "market_bias": "mixed",
+  "latest_market_date": "2026-12-22T03:17:38+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-17T05:00:00+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-22T03:17:35+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 2,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA5 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 5,
-            "ma": 7025.6,
-            "close": 7196.25,
-            "reclaim_lookback": 3
-          }
-        },
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 10,
-            "ma": 7124.3,
-            "close": 7196.25,
-            "reclaim_lookback": 3
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -58,46 +33,21 @@
       "symbol": "ES=F",
       "bar_count": 503,
       "data_quality": {
-        "dropped_invalid_bars": 1
+        "dropped_invalid_bars": 0
       },
-      "latest_close": 7196.25,
-      "latest_volume": 360780,
-      "previous_close": 6972.25,
-      "daily_change_pct": 3.2127
+      "latest_close": 7423.75,
+      "latest_volume": 30353,
+      "previous_close": 7414.75,
+      "daily_change_pct": 0.1214
     },
     "NQ": {
-      "data_time": "2026-12-17T05:00:00+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-22T03:17:38+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 2,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA10 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 10,
-            "ma": 26473.375,
-            "close": 27385.75,
-            "reclaim_lookback": 3
-          }
-        },
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA20 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 20,
-            "ma": 26607.2375,
-            "close": 27385.75,
-            "reclaim_lookback": 3
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -118,34 +68,21 @@
       "symbol": "NQ=F",
       "bar_count": 503,
       "data_quality": {
-        "dropped_invalid_bars": 1
+        "dropped_invalid_bars": 0
       },
-      "latest_close": 27385.75,
-      "latest_volume": 158698,
-      "previous_close": 26249.0,
-      "daily_change_pct": 4.3306
+      "latest_close": 28156.75,
+      "latest_volume": 32983,
+      "previous_close": 28177.5,
+      "daily_change_pct": -0.0736
     },
     "YM": {
-      "data_time": "2026-12-17T05:00:00+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-22T03:17:32+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 1,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_reclaim",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "MA5 曾被跌破，最新 K 棒重新站回",
-          "details": {
-            "period": 5,
-            "ma": 48450.6,
-            "close": 48970.0,
-            "reclaim_lookback": 3
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -166,12 +103,12 @@
       "symbol": "YM=F",
       "bar_count": 503,
       "data_quality": {
-        "dropped_invalid_bars": 1
+        "dropped_invalid_bars": 0
       },
-      "latest_close": 48970.0,
-      "latest_volume": 25467,
-      "previous_close": 47936.0,
-      "daily_change_pct": 2.157
+      "latest_close": 50332.0,
+      "latest_volume": 2047,
+      "previous_close": 50207.0,
+      "daily_change_pct": 0.249
     }
   },
   "errors": {},
