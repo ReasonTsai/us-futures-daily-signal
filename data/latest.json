@@ -1,18 +1,31 @@
 {
-  "generated_at": "2026-12-26T02:33:50.289752+00:00",
+  "generated_at": "2026-12-29T04:22:23.863265+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
-  "market_bias": "mixed",
-  "latest_market_date": "2026-12-24T14:30:00+00:00",
+  "market_bias": "bullish",
+  "latest_market_date": "2026-12-29T04:12:22+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-24T14:30:00+00:00",
-      "bias": "neutral",
+      "data_time": "2026-12-29T04:12:19+00:00",
+      "bias": "bullish",
       "scores": {
-        "bullish": 0,
+        "bullish": 1,
         "bearish": 0
       },
-      "events": [],
+      "events": [
+        {
+          "type": "ma_hold",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
+          "details": {
+            "period": 5,
+            "ma": 7456.1,
+            "low": 7467.0,
+            "close": 7481.0
+          }
+        }
+      ],
       "config": {
         "moving_averages": [
           5,
@@ -35,19 +48,32 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 7494.25,
-      "latest_volume": 1088836,
-      "previous_close": 7441.5,
-      "daily_change_pct": 0.7089
+      "latest_close": 7481.0,
+      "latest_volume": 34375,
+      "previous_close": 7480.25,
+      "daily_change_pct": 0.01
     },
     "NQ": {
-      "data_time": "2026-12-24T14:30:00+00:00",
-      "bias": "neutral",
+      "data_time": "2026-12-29T04:12:22+00:00",
+      "bias": "bullish",
       "scores": {
-        "bullish": 0,
+        "bullish": 1,
         "bearish": 0
       },
-      "events": [],
+      "events": [
+        {
+          "type": "ma_hold",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
+          "details": {
+            "period": 5,
+            "ma": 28127.3,
+            "low": 28130.25,
+            "close": 28222.25
+          }
+        }
+      ],
       "config": {
         "moving_averages": [
           5,
@@ -70,13 +96,13 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 28272.5,
-      "latest_volume": 427268,
-      "previous_close": 28142.5,
-      "daily_change_pct": 0.4619
+      "latest_close": 28222.25,
+      "latest_volume": 35896,
+      "previous_close": 28184.75,
+      "daily_change_pct": 0.1331
     },
     "YM": {
-      "data_time": "2026-12-24T14:30:00+00:00",
+      "data_time": "2026-12-29T04:12:19+00:00",
       "bias": "bullish",
       "scores": {
         "bullish": 1,
@@ -84,15 +110,15 @@
       },
       "events": [
         {
-          "type": "ma_reclaim",
+          "type": "ma_hold",
           "side": "bullish",
           "strength": "normal",
-          "reason": "MA240 曾被跌破，最新 K 棒重新站回",
+          "reason": "價格測試 MA240 後收在均線上方，且未有效跌破",
           "details": {
             "period": 240,
-            "ma": 50729.6583,
-            "close": 50880.0,
-            "reclaim_lookback": 3
+            "ma": 50741.6792,
+            "low": 50752.0,
+            "close": 50810.0
           }
         }
       ],
@@ -118,10 +144,10 @@
       "data_quality": {
         "dropped_invalid_bars": 0
       },
-      "latest_close": 50880.0,
-      "latest_volume": 51038,
-      "previous_close": 50484.0,
-      "daily_change_pct": 0.7844
+      "latest_close": 50810.0,
+      "latest_volume": 2421,
+      "previous_close": 50840.0,
+      "daily_change_pct": -0.059
     }
   },
   "errors": {},
