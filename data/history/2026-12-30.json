@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-30T02:56:30.220020+00:00",
+  "generated_at": "2026-12-31T02:58:05.865303+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
-  "market_bias": "bullish",
-  "latest_market_date": "2026-12-30T02:46:27+00:00",
+  "market_bias": "mixed",
+  "latest_market_date": "2026-12-30T05:00:00+00:00",
   "markets": {
     "ES": {
-      "data_time": "2026-12-30T02:46:27+00:00",
+      "data_time": "2026-12-30T05:00:00+00:00",
+      "bias": "bullish",
+      "scores": {
+        "bullish": 1,
+        "bearish": 0
+      },
+      "events": [
+        {
+          "type": "ma_hold",
+          "side": "bullish",
+          "strength": "normal",
+          "reason": "價格測試 MA10 後收在均線上方，且未有效跌破",
+          "details": {
+            "period": 10,
+            "ma": 7344.431,
+            "low": 7359.0,
+            "close": 7391.5
+          }
+        }
+      ],
+      "config": {
+        "moving_averages": [
+          5,
+          10,
+          20,
+          60,
+          120,
+          240
+        ],
+        "volume_lookback": 20,
+        "extreme_volume_multiple": 2.0,
+        "ma_touch_tolerance": 0.002,
+        "reclaim_lookback": 3,
+        "close_confirmation": 0.001
+      },
+      "warnings": [],
+      "source": "Yahoo Finance",
+      "symbol": "ES=F",
+      "bar_count": 504,
+      "data_quality": {
+        "dropped_invalid_bars": 1
+      },
+      "latest_close": 7391.5,
+      "latest_volume": 878963,
+      "previous_close": 7455.0,
+      "daily_change_pct": -0.8518
+    },
+    "NQ": {
+      "data_time": "2026-12-30T05:00:00+00:00",
       "bias": "neutral",
       "scores": {
         "bullish": 0,
@@ -30,97 +78,24 @@
       },
       "warnings": [],
       "source": "Yahoo Finance",
-      "symbol": "ES=F",
-      "bar_count": 504,
-      "data_quality": {
-        "dropped_invalid_bars": 0
-      },
-      "latest_close": 7457.75,
-      "latest_volume": 22235,
-      "previous_close": 7455.0,
-      "daily_change_pct": 0.0369
-    },
-    "NQ": {
-      "data_time": "2026-12-30T02:46:27+00:00",
-      "bias": "bullish",
-      "scores": {
-        "bullish": 1,
-        "bearish": 0
-      },
-      "events": [
-        {
-          "type": "ma_hold",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "價格測試 MA240 後收在均線上方，且未有效跌破",
-          "details": {
-            "period": 240,
-            "ma": 27929.2468,
-            "low": 27973.5,
-            "close": 28059.0
-          }
-        }
-      ],
-      "config": {
-        "moving_averages": [
-          5,
-          10,
-          20,
-          60,
-          120,
-          240
-        ],
-        "volume_lookback": 20,
-        "extreme_volume_multiple": 2.0,
-        "ma_touch_tolerance": 0.002,
-        "reclaim_lookback": 3,
-        "close_confirmation": 0.001
-      },
-      "warnings": [],
-      "source": "Yahoo Finance",
       "symbol": "NQ=F",
       "bar_count": 504,
       "data_quality": {
-        "dropped_invalid_bars": 0
+        "dropped_invalid_bars": 1
       },
-      "latest_close": 28059.0,
-      "latest_volume": 24766,
+      "latest_close": 27819.25,
+      "latest_volume": 384932,
       "previous_close": 28020.75,
-      "daily_change_pct": 0.1365
+      "daily_change_pct": -0.7191
     },
     "YM": {
-      "data_time": "2026-12-30T02:46:14+00:00",
-      "bias": "bullish",
+      "data_time": "2026-12-30T05:00:00+00:00",
+      "bias": "neutral",
       "scores": {
-        "bullish": 2,
+        "bullish": 0,
         "bearish": 0
       },
-      "events": [
-        {
-          "type": "ma_hold",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "價格測試 MA5 後收在均線上方，且未有效跌破",
-          "details": {
-            "period": 5,
-            "ma": 50767.0,
-            "low": 50789.0,
-            "close": 50819.0
-          }
-        },
-        {
-          "type": "ma_hold",
-          "side": "bullish",
-          "strength": "normal",
-          "reason": "價格測試 MA240 後收在均線上方，且未有效跌破",
-          "details": {
-            "period": 240,
-            "ma": 50746.6042,
-            "low": 50789.0,
-            "close": 50819.0
-          }
-        }
-      ],
+      "events": [],
       "config": {
         "moving_averages": [
           5,
@@ -141,12 +116,12 @@
       "symbol": "YM=F",
       "bar_count": 504,
       "data_quality": {
-        "dropped_invalid_bars": 0
+        "dropped_invalid_bars": 1
       },
-      "latest_close": 50819.0,
-      "latest_volume": 1764,
+      "latest_close": 50315.0,
+      "latest_volume": 42669,
       "previous_close": 50812.0,
-      "daily_change_pct": 0.0138
+      "daily_change_pct": -0.9781
     }
   },
   "errors": {},
