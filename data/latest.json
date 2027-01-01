@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:58:05.865303+00:00",
+  "generated_at": "2027-01-01T03:05:00.813735+00:00",
   "source": "Yahoo Finance unofficial chart endpoint",
   "status": "ok",
   "market_bias": "mixed",
@@ -44,12 +44,12 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "ES=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 1
       },
       "latest_close": 7391.5,
-      "latest_volume": 878963,
+      "latest_volume": 1186202,
       "previous_close": 7455.0,
       "daily_change_pct": -0.8518
     },
@@ -79,12 +79,12 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "NQ=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 1
       },
       "latest_close": 27819.25,
-      "latest_volume": 384932,
+      "latest_volume": 433104,
       "previous_close": 28020.75,
       "daily_change_pct": -0.7191
     },
@@ -114,12 +114,12 @@
       "warnings": [],
       "source": "Yahoo Finance",
       "symbol": "YM=F",
-      "bar_count": 504,
+      "bar_count": 503,
       "data_quality": {
         "dropped_invalid_bars": 1
       },
       "latest_close": 50315.0,
-      "latest_volume": 42669,
+      "latest_volume": 45735,
       "previous_close": 50812.0,
       "daily_change_pct": -0.9781
     }
